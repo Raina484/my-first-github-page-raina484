@@ -25,3 +25,7 @@ node server.js
 2. 用 `git add` 和 `git commit` 保存文件快照
 3. 把项目上传到 GitHub，得到在线仓库
 4. 在分支上修改文件，通过 Pull Request 合并回主分支
+
+## 分支修改演示
+
+这一行是在 `add-hello` 分支上添加的，稍后会通过 Pull Request 合并回 `main`。
