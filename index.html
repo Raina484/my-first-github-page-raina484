@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一个 GitHub 页面</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">我的第一个 GitHub 项目</p>
+    <h1>你好，GitHub！</h1>
+    <p class="intro">这是一个只有几个文件的静态网页。它先在你自己的电脑上运行，然后被上传到 GitHub，变成任何人都能访问的仓库。</p>
+    <button id="hi-button" type="button">点我试试</button>
+    <p id="message" class="message" aria-live="polite">当前状态：第一次提交已完成。</p>
+  </main>
+  <script>
+    const button = document.getElementById('hi-button');
+    const message = document.getElementById('message');
+    button.addEventListener('click', () => {
+      message.textContent = '你刚刚触发了一段 JavaScript。下一步可以把这个小改动提交到 GitHub。';
+    });
+  </script>
+</body>
+</html>
